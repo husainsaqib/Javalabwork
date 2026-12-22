@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans" 
+xmlns:p="http://www.springframework.org/p"
+xmlns:util="http://www.springframework.org/schema/util"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans
+        http://www.springframework.org/schema/beans/spring-beans.xsd
+        http://www.springframework.org/schema/util
+        http://www.springframework.org/schema/util/spring-util.xsd
+        
+        
+        ">
+
+    <!-- bean definitions here -->
+        <util:list id="list1">
+    <value>7084059131</value>
+    <value>9208047678</value>
+    
+    </util:list>
+       <bean id="a1" class="com.cdac.SpringCore.setterdr.Address" p:city="raebareli" p:houseno="27" p:state="uttar pradesh"/>
+    <bean id="u1" class="com.cdac.SpringCore.setterdr.User">
+    <property name="id">
+    <value>12002</value></property>
+    <property name="name" value="rohit"/>
+   <property name="email" value="rohit@gmail.com"/>
+    <property name="address" ref="a1"></property>
+    <property name="phoneno" ref="list1">
+</property>
+    <property name="properties">
+    <map>
+    <entry key="1" value="125yards plot in Raebareli"/>
+    <entry key="2" value="200yard plot in Kanpur"/>
+    
+    </map>
+    
+    </property>
+    </bean>
+    
+    <bean name="u2" class="com.cdac.SpringCore.setterdr.User" p:id="2001" p:name="meena" p:email="meena@gmail.com" p:address-ref="a1" p:util-ref="list1"/>
+
+    
+
+</beans>

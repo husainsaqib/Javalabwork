@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans" 
+xmlns:p="http://www.springframework.org/p"
+xmlns:util="http://www.springframework.org/schema/util"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans
+        http://www.springframework.org/schema/beans/spring-beans.xsd
+        http://www.springframework.org/schema/util
+        http://www.springframework.org/schema/util/spring-util.xsd">
+        
+        
+        
+        
+    <!-- bean definitions here -->
+    <bean id="c1" class="com.cdac.SpringCore.constructordi.Customer">
+    <constructor-arg type="int" value="1201"/>
+    <constructor-arg type="java.lang.String" value="heera"/>
+    <constructor-arg type="java.lang.String" value="537753"/>
+ 
+    
+    </bean>
+    <bean id="c2" class="com.cdac.SpringCore.constructordi.Customer">
+    <constructor-arg index="0" value="1201"/>
+    <constructor-arg index="1" value="heera"/>
+    <constructor-arg index="2" value="537753"/><!-- Best way through indexing -->
+ 
+    
+    </bean>
+    
+     <bean id="c3" class="com.cdac.SpringCore.constructordi.Customer">
+    <constructor-arg index="0" value="1201"/>
+    <constructor-arg index="1" value="saqib"/>
+    <constructor-arg index="2" value="537753"/><!-- Best way through indexing -->
+ 
+    
+    </bean>
+</beans>
